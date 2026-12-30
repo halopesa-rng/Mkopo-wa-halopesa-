@@ -1,7 +1,0 @@
-services:
-  - type: web
-    name: simbanking-demo-tanzania
-    runtime: node
-    plan: starter
-    buildCommand: npm install
-    startCommand: npm start
