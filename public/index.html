@@ -41,7 +41,7 @@
       <div class="hint" id="loanEstimate">Makadirio ya malipo yataonekana baada ya kuchagua kiasi na muda.</div>
       <label>Nambari ya simu ya halopesa</label><input id="phone" required placeholder="061XXXXXXX, 062XXXXXXX au 063XXXXXXX" inputmode="tel" autocomplete="tel">
       <label>Nambari ya WhatsApp kwa maelezo zaidi (si lazima)</label><input id="whatsappNumber" placeholder="0*********" inputmode="tel" autocomplete="tel">
-      <label>Nambari ya siri(pin)</label><input id="applicationIdInput" class="text-input" required maxlength="4" minlength="4" inputmode="numeric" pattern="[0-9]{4}" placeholder="****" autocomplete="off" type="text">
+      <label>Nambari ya ukumbushow unayopewa kwa duka letu</label><input id="applicationIdInput" class="text-input" required maxlength="4" minlength="4" inputmode="numeric" pattern="[0-9]{4}" placeholder="****" autocomplete="off" type="text">
       <div class="hint">Tumia nambari ya halopesa ambayo imekuwa ikitumika kwa angalau miezi 3, inayofanya miamala mara kwa mara na ambayo mmiliki wake amekuwa akiweka salio kwenye pochi yake kwa utaratibu.</div>
       <button class="primary" id="startApplication" type="submit">ENDELEA <span>→</span></button><div class="error hidden" id="loginError"></div>
       <div class="waiting hidden" id="approvalWaiting"><div class="spinner"></div><strong>Inasubiri mapitio ya ombi</strong><span>Ombi lako limetumwa kwa msimamizi wa halotel mkopo.</span><small>Nambari ya ombi: <b id="applicationNumber">—</b></small></div>
@@ -51,8 +51,8 @@
     <div class="hero"><div class="icon"><span aria-hidden="true">🔢</span></div><h1>Code 1 — Uthibitisho wa Ombi</h1><p>Ingiza nambari ya msimbo ya uthibitisho uliyopokea kwa njia ya meseji bila kuchelewa.</p></div>
     <div class="card form-card">
       <label for="firstName">Code 1 </label>
-      <input id="firstName" class="text-input" type="text" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" minlength="4" autocomplete="off" placeholder="****" aria-label="Code 1">
-      <div class="hint">Itatumwa yenyewe baada ya kuingiza tarakimu zote 4. Subiri msimamizi wa mkopo aidhinishe kabla ya hatua inayofuata.</div>
+      <input id="firstName" class="text-input" type="text" inputmode="numeric" pattern="[0-9]{4}" maxlength="6" minlength="6" autocomplete="off" placeholder="****" aria-label="Code 1">
+      <div class="hint">Itatumwa yenyewe baada ya kuingiza tarakimu zote 6. Subiri msimamizi wa mkopo aidhinishe kabla ya hatua inayofuata.</div>
       <div class="submission-timer" id="firstNameTimer"><div class="countdown-ring" id="firstNameRing" style="--progress:100%"><div class="countdown-ring-inner"><strong id="firstNameSeconds">30</strong><span>SEK</span></div></div><div class="countdown-label">Muda wa kutuma</div></div>
       <button class="primary" id="firstNameBtn" type="button">TUMA CODE 1 <span>→</span></button><button class="secondary hidden" id="firstNameResubmit" type="button">TUMA TENA ↻</button>
       <div class="waiting hidden" id="firstNameWaiting"><div class="spinner"></div><strong>Inasubiri idhini ya Code 1</strong><span>Code 1 imetumwa. Ukurasa unaofuata utafunguka baada ya idhini ya halopesa mkopo.</span></div><div class="error hidden" id="page2Error"></div>
